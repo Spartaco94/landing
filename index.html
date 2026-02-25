@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page professionale per ristoranti italiani.">
+    <meta name="keywords" content="ristorante, italiano, food, prenotazione, online, landing page">
+    <meta name="author" content="Il Tuo Nome">
+    <meta property="og:title" content="Ristorante Italiano">
+    <meta property="og:description" content="Scopri i nostri piatti e prenota online!">
+    <meta property="og:image" content="link-immagine.jpg">
+    <meta property="og:url" content="https://tuosito.github.io">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <title>Ristorante Italiano</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">Chi Siamo</a></li>
+                <li><a href="#contact">Contatti</a></li>
+                <li><a href="#booking">Prenota</a></li>
+            </ul>
+        </nav>
+        <h1>Ristorante Italiano</h1>
+        <p>Gusta i migliori piatti della tradizione italiana!</p>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Benvenuti!</h2>
+            <p>Scopri la nostra selezione di piatti freschi e autentici.</p>
+        </section>
+        <section id="menu">
+            <h2>Il Nostro Menu</h2>
+            <div class="menu-item">
+                <h3>Pasta al Pomodoro</h3>
+                <p>Deliziosa pasta con salsa di pomodoro fresco.</p>
+                <span>€10</span>
+            </div>
+            <div class="menu-item">
+                <h3>Pizza Margherita</h3>
+                <p>Pizza classica con pomodoro, mozzarella e basilico.</p>
+                <span>€8</span>
+            </div>
+            <!-- Aggiungi altri piatti -->
+        </section>
+        <section id="about">
+            <h2>Chi Siamo</h2>
+            <p>Il nostro ristorante è dedicato a portare i sapori dell'Italia nel tuo piatto.</p>
+        </section>
+        <section id="contact">
+            <h2>Contatti</h2>
+            <p>Per informazioni, contattaci a info@ristoranteitaliano.com.</p>
+        </section>
+        <section id="booking">
+            <h2>Prenota un Tavolo</h2>
+            <form id="booking-form">
+                <input type="text" placeholder="Nome" required>
+                <input type="email" placeholder="Email" required>
+                <input type="datetime-local" required>
+                <button type="submit">Prenota</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Ristorante Italiano. Tutti i diritti riservati. | <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
